@@ -1,93 +1,21 @@
 {
   "metadata": {
-    "fetchedAt": "23-11-2026",
-    "requestedDay": "23-11-2026",
-    "totalItems": 31,
+    "fetchedAt": "30-11-2026",
+    "requestedDay": "30-11-2026",
+    "totalItems": 25,
     "pageSize": 1000
   },
   "items": [
     {
-      "id": 8075,
-      "title": "Özel Tüketim Vergisi Beyan ve Ödemesi",
-      "description": "1-15 Kasım 2026 Dönemine Ait Petrol ve Doğalgaz Ürünlerine İlişkin Özel Tüketim Vergisinin Beyanı ve Ödemesi",
-      "startdate": "16-11-2026",
-      "stopdate": "25-11-2026",
-      "priority": 1,
-      "taxType": "Özel Tüketim Vergisi",
-      "periodDescription": "1-15 Kasım 2026 Dönemi",
-      "subject": "Beyan ve Ödeme",
-      "startDateBeforeStopDate": true
-    },
-    {
-      "id": 8074,
-      "title": "Katma Değer Vergisi Tevkifatı Beyan ve Ödemesi",
-      "description": "Ekim 2026 Dönemine Ait Vergi Sorumlularının Tevkif Ettikleri Katma Değer Vergisinin Beyanı ve Ödemesi",
-      "startdate": "01-11-2026",
-      "stopdate": "25-11-2026",
-      "priority": 1,
-      "taxType": "Katma Değer Vergisi",
-      "periodDescription": "Ekim 2026 Dönemi",
-      "subject": "Beyan ve Ödeme",
-      "startDateBeforeStopDate": true
-    },
-    {
-      "id": 8079,
-      "title": "Sürekli Mükellefiyette Makbuz Karşılığı Damga Vergisinin Beyan ve Ödemesi",
-      "description": "Ekim 2026 Dönemine Ait Sürekli Mükellefiyeti Bulunanlar İçin Makbuz Karşılığı Ödenmesi Gereken Damga Vergisinin Beyanı ve Ödemesi",
-      "startdate": "01-11-2026",
-      "stopdate": "26-11-2026",
-      "priority": 1,
-      "taxType": "Damga Vergisi",
-      "periodDescription": "Ekim 2026 Dönemi",
-      "subject": "Beyan ve Ödeme",
-      "startDateBeforeStopDate": true
-    },
-    {
-      "id": 8078,
-      "title": "İstihkaktan Kesinti Suretiyle Tahsil Edilen Damga Vergisinin  Beyan ve Ödemesi",
-      "description": "Ekim 2026 Dönemine Ait İstihkaktan Kesinti Suretiyle Tahsil Edilen Damga  Vergisinin Beyanı ve Ödemesi",
-      "startdate": "01-11-2026",
-      "stopdate": "26-11-2026",
-      "priority": 1,
-      "taxType": "Damga Vergisi",
-      "periodDescription": "Ekim 2026 Dönemi",
-      "subject": "Beyan ve Ödeme",
-      "startDateBeforeStopDate": true
-    },
-    {
-      "id": 8077,
-      "title": "Gelir ve Kurumlar Vergisi Tevkifatlarının Beyan ve Ödemesi",
-      "description": "Ekim 2026 Dönemine Ait GVK 94. Madde ile KVK 15. ve 30. Maddelerine Göre Yapılan Tevkifatların Muhtasar ve Prim Hizmet Beyannamesi ile Beyanı ve Ödemesi",
-      "startdate": "01-11-2026",
-      "stopdate": "26-11-2026",
-      "priority": 1,
-      "taxType": "Gelir Vergisi,Kurumlar Vergisi",
-      "periodDescription": "Ekim 2026 Dönemi",
-      "subject": "Beyan ve Ödeme",
-      "startDateBeforeStopDate": true
-    },
-    {
-      "id": 8076,
-      "title": "Konaklama Vergisi Beyan ve Ödemesi",
-      "description": "Ekim 2026 Dönemine Ait Konaklama Vergisinin Beyanı ve Ödemesi",
-      "startdate": "01-11-2026",
-      "stopdate": "26-11-2026",
-      "priority": 2,
-      "taxType": "Konaklama Vergisi",
-      "periodDescription": "Ekim 2026 Dönemi",
-      "subject": "Beyan ve Ödeme",
-      "startDateBeforeStopDate": true
-    },
-    {
-      "id": 8084,
-      "title": "Emlak Vergisinin Taksit Ödemesi",
-      "description": "2026 Yılı Emlak Vergisinin 2. Taksit Ödemesi",
+      "id": 8089,
+      "title": "Taşınmaz ve Motorlu Taşıt İlanlarını Platformları Üzerinden Yayımlayanlar ile Günübirlik Konut Kiralama İşini Platformları Üzerinden Sağlayanların Bildirimi",
+      "description": "Ekim 2026 Dönemine Ait 538 Sıra No.lu VUKGT kapsamında Taşınmaz (Satış/Kiralama) ve Motorlu Taşıt (Satış) İlanlarını Platformları Üzerinden Yayımlayanlar ile Günübirlik Konut Kiralama İşini Platformları Üzerinden Sağlayanlarca Bildirim Verilmesi",
       "startdate": "01-11-2026",
       "stopdate": "30-11-2026",
       "priority": 2,
-      "taxType": "Emlak Vergisi",
-      "periodDescription": "2026 Yılı 2. Taksit",
-      "subject": "Ödeme",
+      "taxType": "Vergi Usul Kanunu",
+      "periodDescription": "Ekim 2026 Dönemi",
+      "subject": "Bildirim",
       "startDateBeforeStopDate": true
     },
     {
@@ -98,6 +26,18 @@
       "stopdate": "30-11-2026",
       "priority": 2,
       "taxType": "Çevre Temizlik Vergisi",
+      "periodDescription": "2026 Yılı 2. Taksit",
+      "subject": "Ödeme",
+      "startDateBeforeStopDate": true
+    },
+    {
+      "id": 8084,
+      "title": "Emlak Vergisinin Taksit Ödemesi",
+      "description": "2026 Yılı Emlak Vergisinin 2. Taksit Ödemesi",
+      "startdate": "01-11-2026",
+      "stopdate": "30-11-2026",
+      "priority": 2,
+      "taxType": "Emlak Vergisi",
       "periodDescription": "2026 Yılı 2. Taksit",
       "subject": "Ödeme",
       "startDateBeforeStopDate": true
@@ -187,18 +127,6 @@
       "startDateBeforeStopDate": true
     },
     {
-      "id": 8089,
-      "title": "Taşınmaz ve Motorlu Taşıt İlanlarını Platformları Üzerinden Yayımlayanlar ile Günübirlik Konut Kiralama İşini Platformları Üzerinden Sağlayanların Bildirimi",
-      "description": "Ekim 2026 Dönemine Ait 538 Sıra No.lu VUKGT kapsamında Taşınmaz (Satış/Kiralama) ve Motorlu Taşıt (Satış) İlanlarını Platformları Üzerinden Yayımlayanlar ile Günübirlik Konut Kiralama İşini Platformları Üzerinden Sağlayanlarca Bildirim Verilmesi",
-      "startdate": "01-11-2026",
-      "stopdate": "30-11-2026",
-      "priority": 2,
-      "taxType": "Vergi Usul Kanunu",
-      "periodDescription": "Ekim 2026 Dönemi",
-      "subject": "Bildirim",
-      "startDateBeforeStopDate": true
-    },
-    {
       "id": 8054,
       "title": "Elektronik Defter Beratları",
       "description": "Geçici Vergi Dönemleri Bazında Yükleme Tercihinde Bulunmuş Gelir Vergisi Mükelleflerinin Eylül 2026 Dönemine Ait Elektronik Defter Beratlarının Yüklenmesi",
@@ -247,18 +175,6 @@
       "startDateBeforeStopDate": true
     },
     {
-      "id": 8016,
-      "title": "Elektronik Defter Beratları",
-      "description": "Geçici Vergi Dönemleri Bazında Yükleme Tercihinde Bulunmuş Diğer Mükelleflerin Ağustos 2026 Dönemine Ait Elektronik Defter Beratlarının Yüklenmesi",
-      "startdate": "01-09-2026",
-      "stopdate": "14-12-2026",
-      "priority": 1,
-      "taxType": "Vergi Usul Kanunu",
-      "periodDescription": "Ağustos 2026 Dönemi",
-      "subject": "Berat",
-      "startDateBeforeStopDate": true
-    },
-    {
       "id": 7983,
       "title": "Elektronik Defter Beratları",
       "description": "Geçici Vergi Dönemleri Bazında Yükleme Tercihinde Bulunmuş Diğer Mükelleflerin Temmuz 2026 Dönemine Ait Elektronik Defter Beratlarının Yüklenmesi",
@@ -267,6 +183,18 @@
       "priority": 1,
       "taxType": "Vergi Usul Kanunu",
       "periodDescription": "Temmuz 2026 Dönemi",
+      "subject": "Berat",
+      "startDateBeforeStopDate": true
+    },
+    {
+      "id": 8016,
+      "title": "Elektronik Defter Beratları",
+      "description": "Geçici Vergi Dönemleri Bazında Yükleme Tercihinde Bulunmuş Diğer Mükelleflerin Ağustos 2026 Dönemine Ait Elektronik Defter Beratlarının Yüklenmesi",
+      "startdate": "01-09-2026",
+      "stopdate": "14-12-2026",
+      "priority": 1,
+      "taxType": "Vergi Usul Kanunu",
+      "periodDescription": "Ağustos 2026 Dönemi",
       "subject": "Berat",
       "startDateBeforeStopDate": true
     },
